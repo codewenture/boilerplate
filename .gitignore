@@ -1,0 +1,53 @@
+# Environment — commit only the example template
+.env
+.env.local
+.env.prod
+.env.production
+.env.staging
+.env.test
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Logs
+logs/
+*.log
+
+# Uploads & data
+uploads/
+data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ruff
+.ruff_cache/
+
+# Alembic
+# (keep versions/ tracked — only ignore local DB state)
+
+# Deploy script state (auto-generated, not for version control)
+scripts/.deploy-override.yml
+scripts/.deploy-state

@@ -1,0 +1,32 @@
+# Web framework
+fastapi>=0.136.0
+uvicorn[standard]>=0.32.0
+
+# Database — ORM + migrations
+sqlalchemy[asyncio]>=2.0.40
+alembic>=1.18.0
+
+# Database drivers — uncomment the one matching your DB_DRIVER in .env
+# MySQL (default)
+aiomysql>=0.2.0
+pymysql>=1.1.3
+# PostgreSQL
+# asyncpg>=0.29.0
+# psycopg2-binary>=2.9.9
+# SQLite
+# aiosqlite>=0.20.0
+
+# Settings & validation
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# Auth & security
+PyJWT>=2.10.0
+bcrypt>=4.1.0
+cryptography>=44.0.0
+
+# File uploads
+python-multipart>=0.0.18
+
+# HTTP client (external email service, webhooks)
+httpx>=0.28.0

@@ -1,0 +1,9 @@
+"""Field length and validation constants."""
+
+LIMIT_UUID = 36
+LIMIT_NAME = 150
+LIMIT_USERNAME = 100
+LIMIT_PASSWORD = 128
+LIMIT_EMAIL = 254
+LIMIT_PHONE = 20
+LIMIT_TEXT = 500

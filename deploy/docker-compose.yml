@@ -1,0 +1,21 @@
+services:
+  api:
+    container_name: ${CONTAINER_NAME:-python-app}
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    restart: always
+    ports:
+      - ${PORT:-8000}:8000
+    volumes:
+      - ${SERVER_UPLOADS_PATH:-../uploads}:/app/uploads
+      - ../data:/app/data
+      - ../logs:/app/logs
+    healthcheck:
+      test: ["CMD-SHELL", "curl --silent --fail http://localhost:8000/health || exit 1"]
+      start_period: 60s
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    env_file:
+      - ../${ENV_FILE:-.env.local}

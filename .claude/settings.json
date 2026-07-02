@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "file=\"$CLAUDE_TOOL_INPUT_file_path\"; if [[ \"$file\" == *.py ]]; then ruff check --fix \"$file\" 2>/dev/null; fi"
+          }
+        ]
+      }
+    ]
+  }
+}
